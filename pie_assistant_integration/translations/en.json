@@ -1,0 +1,22 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Pie Assistant",
+        "description": "Configure your Pie Assistant add-on. Satellite is used for search announcements. Media player + thinking sound play a looping sound while the AI is processing.",
+        "data": {
+          "agent_url": "Pie Assistant API URL",
+          "satellite_entity_id": "Assist Satellite entity ID (e.g. assist_satellite.assist_microphone)",
+          "media_player_entity_id": "Media Player for thinking sound (e.g. media_player.vlc_telnet)",
+          "thinking_sound": "Thinking sound path (e.g. media-source://media_source/local/thinking.wav)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to Pie Assistant. Make sure the add-on is running and the URL is correct."
+    },
+    "abort": {
+      "already_configured": "Pie Assistant is already configured."
+    }
+  }
+}
