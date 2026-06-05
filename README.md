@@ -1,6 +1,7 @@
 # Pie Assistant Custom Integration
 
-Welcome to the **Pie Assistant Integration** repository! This custom component bridges your local **Home Assistant OS** core with the external Pie Assistant AI containers[cite: 1]. It intercepts your voice commands, processes the natural language using a custom-built, rule-based NLU algorithm, and routes the data to either your smart home devices or the local AI RAG pipeline.
+Welcome to the **Pie Assistant Integration** repository! This custom component bridges your local **Home Assistant OS** core with the external Pie Assistant AI containers. It intercepts your voice commands, processes the natural language using a custom-built, rule-based NLU algorithm, and routes the data to either your smart home devices or the local AI RAG pipeline.
+
 ---
 
 ## ✨ Integration Features
@@ -8,7 +9,7 @@ Welcome to the **Pie Assistant Integration** repository! This custom component b
 This integration runs directly inside the Home Assistant core and acts as the intelligent traffic director for your voice commands:
 
 * **Custom Conversational Agent:** Bypasses standard limitations by providing a dedicated conversational intent pipeline.
-* **Rule-Based NLU Matching:** Maps natural language commands to your specific home setup. It extracts operational intents, domains, and areas, then ranks possible entity matches using exact aliases, display names, and device IDs[cite: 1].
+* **Rule-Based NLU Matching:** Maps natural language commands to your specific home setup. It extracts operational intents, domains, and areas, then ranks possible entity matches using exact aliases, display names, and device IDs[: 1].
 * **Seamless Action Execution:** Formulates JSON payloads to instantly execute smart home commands (like turning on lights or setting the AC) locally without AI latency.
 * **AI Fallback Routing:** If a command is not a direct device action, the integration automatically forwards the query via an HTTP POST request to your locally hosted RAG engine and Ollama service.
 * **Audible Feedback:** Loops a custom "thinking" audio track via your designated media player to provide immediate user feedback while the edge AI generates a response.
@@ -19,8 +20,8 @@ This integration runs directly inside the Home Assistant core and acts as the in
 
 To maintain a secure and fully localized environment, this integration is installed manually using the official **Samba share (SMB)** add-on.
 
-### Step 1: Install the Samba Share Add-on
-1. Open your Home Assistant dashboard.
+### Step  : Install the Samba Share Add-on
+ . Open your Home Assistant dashboard.
 2. Navigate to **Settings** > **Add-ons** > **Add-on Store**.
 3. Search for **Samba share** and click **Install**.
 4. Once installed, go to the **Configuration** tab. Define a **Username** and **Password** (these are required for the add-on to start), save your changes, and click **Start** on the Info tab.
